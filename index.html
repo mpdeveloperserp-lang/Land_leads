@@ -2612,27 +2612,30 @@ let suppressHistoryPush = false;
   function openPanelFor(select, display){
     const panel = document.createElement('div');
     panel.className = 'csel-panel';
+    // The search box and list container are built ONCE below — not
+    // re-created on every keystroke (that was the earlier bug: rebuilding
+    // the whole panel, search box included, inside the search box's own
+    // 'input' handler destroys the focused input and creates an unfocused
+    // new one, so only the next keystroke after clicking back in ever
+    // landed — looking like letters appearing "one by one" instead of
+    // building up a search phrase). Only renderList() below, which touches
+    // just the <div class="csel-list">, runs per keystroke now.
+    panel.innerHTML = '<input type="text" class="csel-search" placeholder="Search…" autocomplete="off"><div class="csel-list" role="listbox"></div>';
     document.body.appendChild(panel);
     display.classList.add('csel-open');
+    const search = panel.querySelector('.csel-search');
+    const list = panel.querySelector('.csel-list');
 
-    function renderRows(filterText){
+    function renderList(filterText){
       const q = (filterText||'').trim().toLowerCase();
       const opts = Array.from(select.options);
       const rows = opts.filter(o => !q || o.textContent.toLowerCase().includes(q));
-      panel.innerHTML =
-        '<input type="text" class="csel-search" placeholder="Search…" autocomplete="off">' +
-        '<div class="csel-list" role="listbox">' +
-        (rows.length ? rows.map(o => {
-          const isSel = o.value === select.value;
-          return '<div class="csel-option' + (isSel?' csel-selected':'') + (o.disabled?' csel-opt-disabled':'') + '" data-value="' + String(o.value).replace(/"/g,'&quot;') + '" role="option">' +
-            '<span class="csel-check">' + (isSel ? '&#10003;' : '') + '</span><span class="csel-opt-text">' + (o.textContent || ' ') + '</span></div>';
-        }).join('') : '<div class="csel-empty">No matches</div>') +
-        '</div>';
-      const search = panel.querySelector('.csel-search');
-      search.value = filterText || '';
-      search.addEventListener('input', () => renderRows(search.value));
-      search.addEventListener('keydown', (e) => { e.stopPropagation(); if(e.key==='Escape'){ closeOpenPanel(); display.focus(); } });
-      panel.querySelectorAll('.csel-option:not(.csel-opt-disabled)').forEach(row => {
+      list.innerHTML = rows.length ? rows.map(o => {
+        const isSel = o.value === select.value;
+        return '<div class="csel-option' + (isSel?' csel-selected':'') + (o.disabled?' csel-opt-disabled':'') + '" data-value="' + String(o.value).replace(/"/g,'&quot;') + '" role="option">' +
+          '<span class="csel-check">' + (isSel ? '&#10003;' : '') + '</span><span class="csel-opt-text">' + (o.textContent || ' ') + '</span></div>';
+      }).join('') : '<div class="csel-empty">No matches</div>';
+      list.querySelectorAll('.csel-option:not(.csel-opt-disabled)').forEach(row => {
         row.addEventListener('click', () => {
           const v = row.dataset.value;
           if(select.value !== v){
@@ -2646,7 +2649,9 @@ let suppressHistoryPush = false;
         });
       });
     }
-    renderRows('');
+    search.addEventListener('input', () => renderList(search.value));
+    search.addEventListener('keydown', (e) => { e.stopPropagation(); if(e.key==='Escape'){ closeOpenPanel(); display.focus(); } });
+    renderList('');
 
     const r = display.getBoundingClientRect();
     const maxH = 260;
@@ -2657,8 +2662,7 @@ let suppressHistoryPush = false;
     if(openUp){ panel.style.bottom = Math.round(window.innerHeight - r.top) + 'px'; }
     else { panel.style.top = Math.round(r.bottom) + 'px'; }
 
-    const search = panel.querySelector('.csel-search');
-    if(search) search.focus();
+    search.focus();
 
     openState = {
       select, panel, display,
