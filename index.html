@@ -109,6 +109,7 @@
   .chart-sub{font-size:11.5px;color:var(--muted);margin:-6px 0 8px;}
   svg.chart{width:100%;height:auto;display:block;overflow:visible;}
   svg.chart .ch-lbl{font-size:12px;fill:#3d4554;}
+  html[data-theme] svg.chart .ch-lbl{fill:var(--ch-label);}
   svg.chart .ch-val{font-size:11.5px;font-weight:700;fill:var(--navy);font-variant-numeric:tabular-nums;}
   svg.chart .ch-axis{font-size:11px;fill:var(--muted);}
   svg.chart .ch-in{font-size:11px;font-weight:700;fill:#fff;pointer-events:none;}
@@ -657,7 +658,7 @@
 
   /* ---------- MP logo watermark: fixed in the centre of the screen, behind nothing clickable ---------- */
   .watermark{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none;z-index:5;}
-  .watermark img{width:min(52vw,560px);height:auto;opacity:.06;user-select:none;-webkit-user-drag:none;
+  .watermark img{width:min(38vw,420px);height:auto;opacity:.05;user-select:none;-webkit-user-drag:none;
     transition:opacity .35s var(--ease), filter .35s var(--ease);}
   html[data-theme="dark"] .watermark img{filter:brightness(0) invert(1);opacity:.045;}
   @media (max-width:700px){ .watermark img{width:78vw;} }
@@ -695,7 +696,7 @@
      Everything below only restyles; data, pop-ups and charts behave exactly as before.
      ===================================================================================== */
   :root{
-    --bg:#EFE9E3; --card:rgba(255,255,255,.58); --card-2:rgba(255,255,255,.55); --border:rgba(255,255,255,.8);
+    --bg:#EFE9E3; --card:rgba(255,255,255,.82); --card-2:rgba(255,255,255,.76); --border:rgba(255,255,255,.9);
     --ink:#1D1713; --muted:#6E645C; --navy-pale:rgba(255,255,255,.62);
     --solid:#FFFFFF; --solid-2:#F5F0EB; --edge:rgba(40,28,20,.08);
     --shadow:0 10px 34px rgba(60,38,20,.10), inset 0 1px 0 rgba(255,255,255,.9);
@@ -705,7 +706,7 @@
     --blur:blur(22px) saturate(160%);
   }
   html[data-theme="dark"]{
-    --bg:#171210; --card:rgba(255,255,255,.075); --card-2:rgba(255,255,255,.07); --border:rgba(255,255,255,.13);
+    --bg:#171210; --card:rgba(37,30,26,.86); --card-2:rgba(37,30,26,.78); --border:rgba(255,255,255,.14);
     --ink:#F6F1EC; --muted:rgba(246,241,236,.62); --navy-pale:rgba(255,255,255,.09);
     --solid:#251E1A; --solid-2:#2D2521; --edge:rgba(255,255,255,.10);
     --shadow:0 18px 50px rgba(0,0,0,.38), inset 0 1px 0 rgba(255,255,255,.12);
@@ -718,12 +719,12 @@
   /* backdrop: warm blurred glow blobs that drift slowly (the "room" behind the glass in the video) */
   .glass-bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;
     background:linear-gradient(160deg,#F7F1EA,#EBE1D8 55%,#F3E9E1);transition:background .5s var(--ease);}
-  .glass-bg i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:gdrift 26s ease-in-out infinite alternate;transition:background .5s var(--ease), opacity .5s;}
+  .glass-bg i{position:absolute;border-radius:50%;filter:blur(110px);opacity:.38;animation:gdrift 26s ease-in-out infinite alternate;transition:background .5s var(--ease), opacity .5s;}
   .glass-bg i:nth-child(1){width:46vw;height:46vw;left:-12vw;top:-14vw;background:#FFB27A;}
   .glass-bg i:nth-child(2){width:40vw;height:40vw;right:-10vw;top:22vh;background:#D9A5B4;animation-duration:32s;animation-delay:-8s;}
   .glass-bg i:nth-child(3){width:42vw;height:42vw;left:26vw;bottom:-18vw;background:#A9CDBE;animation-duration:30s;animation-delay:-14s;}
   html[data-theme="dark"] .glass-bg{background:linear-gradient(160deg,#261D18,#151110 58%,#1E1611);}
-  html[data-theme="dark"] .glass-bg i{opacity:.42;}
+  html[data-theme="dark"] .glass-bg i{opacity:.26;}
   html[data-theme="dark"] .glass-bg i:nth-child(1){background:#B8581F;}
   html[data-theme="dark"] .glass-bg i:nth-child(2){background:#7A3446;}
   html[data-theme="dark"] .glass-bg i:nth-child(3){background:#3B6A5A;}
@@ -1158,6 +1159,21 @@
   /* ---------- #page-title now lives in .page-head as an <h1>; keep the same id so
      every existing render()/applyRoleVisibility() line that sets its text still works ---------- */
   .page-head h1#page-title{margin:0;}
+
+  /* ---------- fix-up pass: a few older Land Leads rules hardcoded a plain white
+     background and paired it with var(--navy)/var(--ink)/var(--muted) text. Those
+     text colors now flip light/dark with the theme, so on an un-themed white box
+     they went invisible in dark mode (edit/delete icons, the org tree, stage pills).
+     Giving them the same theme-aware surface used everywhere else fixes that. ---------- */
+  .icon-btn{background:var(--solid);border-color:var(--edge);}
+  .icon-btn:not(.icon-ok):not(:hover){color:var(--muted);}
+  .org-node{background:var(--solid);border-color:var(--edge);}
+  .org-node .nm{color:var(--ink);}
+  .stage-pill{background:var(--solid-2);color:var(--muted);border-color:var(--edge);}
+  .stage-pill.now{background:var(--acc-grad);color:#fff;}
+  .logo-badge{background:var(--solid);}
+  .form-grid > div:not(.full) > label{color:var(--muted);}
+  .two-col .form-grid > div:not(.full) > label, .erp-split .form-grid:not(.one-col) > div:not(.full) > label{color:var(--muted);}
 
 </style>
 </head>
@@ -3130,7 +3146,7 @@ function showCallReminderPopup(){
   document.getElementById('modal-root').innerHTML = `
     <div class="modal-overlay" id="rem-overlay">
       <div class="modal" role="dialog" aria-labelledby="rem-title" style="max-width:720px;">
-        <div class="modal-head" style="background:var(--navy);border-bottom:3px solid var(--gold);"><h3 id="rem-title">📞 Call Reminders — ${fmtDate(new Date())}</h3><button class="x" id="rem-x" aria-label="Close">&times;</button></div>
+        <div class="modal-head"><h3 id="rem-title">📞 Call Reminders — ${fmtDate(new Date())}</h3><button class="x" id="rem-x" aria-label="Close">&times;</button></div>
         <div class="modal-body">
           <p style="font-size:13px;margin:0 0 10px;">Hi <b>${currentUser.name}</b>, you have <b>${due.length}</b> follow-up call${due.length===1?'':'s'} due${overdueN?` — <b style="color:var(--danger)">${overdueN} overdue</b>`:''}. Click a lead to open it.</p>
           ${mine.length ? `<h4 style="margin:8px 0 4px;color:var(--navy);">Your calls (${mine.length})</h4>${mine.map(row).join('')}` : ''}
@@ -3764,7 +3780,20 @@ function leadMatchesFilters(l, f){
 // each bar, rounded data-ends, hover tooltips, click a bar to drill into the
 // matching leads. Palette validated (light surface): indigo #4A3AA7,
 // orange #E8812F, green #1BAF7A — every bar also carries a visible value.
-const BRAND = { indigo:'#4A52B4', orange:'#EA7726', green:'#1BAF7A', grid:'#E8ECF2', ink:'#1F2430', muted:'#6B7280' };
+// BRAND used to be a static palette, so the inline SVG charts never matched the
+// glass theme and never changed color when the theme toggle was used. It's now a
+// live proxy onto the theme's own CSS variables — every existing BRAND.xxx call
+// site below is unchanged, but it now reads the CURRENT theme at chart-draw time.
+const BRAND_FALLBACK = { indigo:'#4A52B4', orange:'#EA7726', green:'#1BAF7A', grid:'#E8ECF2', ink:'#1F2430', muted:'#6B7280' };
+const BRAND = new Proxy({}, { get(_t, prop){
+  try{
+    const map = { indigo:'--ch-navy', orange:'--ch-gold', green:'--teal', grid:'--ch-grid', ink:'--ch-label', muted:'--ch-tick' };
+    const varName = map[prop];
+    if(!varName) return BRAND_FALLBACK[prop];
+    const val = getComputedStyle(document.documentElement).getPropertyValue(varName).trim();
+    return val || BRAND_FALLBACK[prop];
+  }catch(e){ return BRAND_FALLBACK[prop]; }
+}});
 function chEsc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 function chFmt(n){ if(n==null||isNaN(n)) return '—'; const a=Math.abs(n); return a>=1000 ? Number(n).toLocaleString('en-IN',{maximumFractionDigits:0}) : (Number.isInteger(n)? String(n) : Number(n).toFixed(a<10?2:1)); }
 function chAttrs(a){ return a ? Object.entries(a).map(([k,v])=>` ${k}="${chEsc(v)}"`).join('') : ''; }
@@ -7133,6 +7162,18 @@ function setTheme(theme){
   document.documentElement.setAttribute('data-theme', theme);
   try{ localStorage.setItem('llTheme', theme); }catch(e){}
   const lbl = document.getElementById('themeLabel'); if(lbl) lbl.textContent = theme==='dark' ? 'Dark' : 'Light';
+  // The dashboard/analytics charts are hand-drawn inline SVG colored at render time
+  // (via BRAND, now theme-aware) rather than live CSS, so they don't recolor on
+  // their own when the theme flips. Re-render the current page when it holds a
+  // chart, with a quick fade so the recolor reads as a transition, not a jump.
+  try{
+    const vr = document.getElementById('view-root');
+    if(vr && vr.querySelector('svg.chart') && typeof render === 'function'){
+      vr.style.transition = 'opacity .18s ease';
+      vr.style.opacity = '0.3';
+      setTimeout(function(){ render(); requestAnimationFrame(function(){ vr.style.opacity = '1'; }); }, 170);
+    }
+  }catch(e){}
 }
 (function(){
   const cur = document.documentElement.getAttribute('data-theme') || 'light';
