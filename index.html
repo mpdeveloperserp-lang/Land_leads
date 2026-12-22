@@ -11,8 +11,6 @@
   if(navigator.webdriver) document.documentElement.classList.add('no-motion');   // automated test runs: no animation
 })();
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <title>Land Leads ERP — Working Model</title>
 <!--
   FIREBASE SDK — loaded here so the app is genuinely wired to Firestore/Storage,
@@ -99,9 +97,9 @@
      module — we find multiple gaps in multiple pages"). */
   main{padding:20px 24px 60px;width:100%;}
   /* Sales-Dashboard-style chart pages */
-  .dash-h1{font-family:Georgia,'Times New Roman',serif;color:var(--gold);font-size:22px;font-weight:400;margin:26px 0 6px;display:flex;align-items:center;gap:12px;}
+  .dash-h1{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--gold);font-size:22px;font-weight:400;margin:26px 0 6px;display:flex;align-items:center;gap:12px;}
   .dash-h1::after{content:'';flex:1;height:1px;background:var(--border);}
-  .dash-h2{font-family:Georgia,'Times New Roman',serif;color:var(--navy);font-size:14px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;margin:16px 0 10px;display:flex;align-items:center;gap:12px;}
+  .dash-h2{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--navy);font-size:14px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;margin:16px 0 10px;display:flex;align-items:center;gap:12px;}
   .dash-h2::after{content:'';flex:1;height:1px;background:var(--border);}
   .chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:6px;}
   .chart-card{padding:16px 18px;}
@@ -328,8 +326,8 @@
     --bg:#F4F5F7; --card:#FFFFFF; --ink:#20244D; --muted:#666FA0; --border:#E4E5F0;
   }
   *{box-sizing:border-box;}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;}
-  h1,h2,h3,.display{font-family:'Fraunces',serif;}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;}
+  h1,h2,h3,.display{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;}
   .num{font-variant-numeric:tabular-nums;}
   .hidden{display:none !important;}
   /* ---------- Header ---------- */
@@ -371,7 +369,7 @@
   .drop .fname{font-size:13.5px;color:var(--ink);font-weight:600;word-break:break-all;}
   .drop .hint{font-size:12px;color:#98A2B3;margin-top:4px;}
   .drop input{display:none;}
-  .btn{appearance:none;border:none;border-radius:7px;padding:11px 22px;font-family:'Inter',sans-serif;font-weight:600;font-size:13.5px;cursor:pointer;transition:transform .1s, opacity .15s;}
+  .btn{appearance:none;border:none;border-radius:7px;padding:11px 22px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:600;font-size:13.5px;cursor:pointer;transition:transform .1s, opacity .15s;}
   .btn:active{transform:translateY(1px);}
   .btn-primary{background:var(--navy);color:#fff;}
   .btn-primary:disabled{opacity:.4;cursor:not-allowed;}
@@ -394,7 +392,7 @@
   .hero-half.spent{background:linear-gradient(135deg,#1B1F55 0%,var(--navy) 100%);}
   @media (max-width:1150px){.hero-split{grid-template-columns:1fr 1fr;}}
   .hero-half .lbl{font-size:12px;text-transform:uppercase;letter-spacing:.08em;font-weight:700;opacity:.85;margin-bottom:8px;}
-  .hero-half .big{font-family:'Fraunces',serif;font-size:36px;font-weight:700;line-height:1;margin-bottom:6px;}
+  .hero-half .big{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:36px;font-weight:700;line-height:1;margin-bottom:6px;}
   .hero-half .sub2{font-size:12.5px;opacity:.9;}
   .hero-bar{height:6px;background:rgba(255,255,255,.35);position:relative;margin-top:8px;}
   .hero-bar .fill{position:absolute;left:0;top:0;bottom:0;background:#fff;}
@@ -405,12 +403,12 @@
   .filter-field.date-range{min-width:300px;max-width:380px;flex:1.4;}
   .date-pair{display:flex;align-items:center;gap:6px;}
   .date-pair span{font-size:12px;color:var(--muted);font-weight:600;}
-  .date-pair input{flex:1;min-width:0;padding:8px 9px;border:1px solid var(--border);border-radius:7px;font-size:13px;font-family:'Inter',sans-serif;color:var(--ink);background:#fff;}
+  .date-pair input{flex:1;min-width:0;padding:8px 9px;border:1px solid var(--border);border-radius:7px;font-size:13px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;}
   .date-pair input:focus{outline:none;border-color:var(--gold);}
   .date-pair .date-clear{appearance:none;border:none;background:transparent;color:var(--muted);font-size:16px;line-height:1;cursor:pointer;padding:2px 4px;border-radius:5px;}
   .date-pair .date-clear:hover{background:var(--navy-pale);color:var(--navy);}
   .multiselect{position:relative;}
-  .multiselect-btn{width:100%;text-align:left;padding:9px 11px;border:1px solid var(--border);border-radius:7px;font-size:13px;font-family:'Inter',sans-serif;color:var(--ink);background:#fff;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .multiselect-btn{width:100%;text-align:left;padding:9px 11px;border:1px solid var(--border);border-radius:7px;font-size:13px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
   .multiselect-btn::after{content:'▾';float:right;color:var(--muted);margin-left:8px;}
   .multiselect-panel{display:none;position:absolute;top:calc(100% + 4px);left:0;min-width:100%;max-height:280px;overflow-y:auto;background:#fff;border:1px solid var(--border);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.14);padding:6px;z-index:30;}
   .multiselect.open .multiselect-panel{display:block;}
@@ -424,7 +422,7 @@
   .filter-chip{background:var(--navy-pale);color:var(--navy);border:1px solid var(--border);border-radius:20px;padding:4px 12px;font-weight:600;}
   .filter-note{color:var(--muted);}
   .tabs{display:flex;gap:4px;margin:26px 0 22px;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg);z-index:20;padding-top:4px;overflow-x:auto;}
-  .tab-btn{appearance:none;border:none;background:transparent;padding:11px 20px;font-family:'Inter',sans-serif;font-weight:600;font-size:13.5px;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .15s, border-color .15s;white-space:nowrap;}
+  .tab-btn{appearance:none;border:none;background:transparent;padding:11px 20px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:600;font-size:13.5px;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .15s, border-color .15s;white-space:nowrap;}
   .tab-btn:hover{color:var(--navy);}
   .tab-btn.active{color:var(--navy);border-bottom-color:var(--gold);}
   .page{display:block;scroll-margin-top:56px;}
@@ -432,7 +430,7 @@
   .section-title h2{font-size:16px;margin:0;color:var(--navy);text-transform:uppercase;letter-spacing:.06em;}
   .section-title .line{flex:1;height:1px;background:var(--border);}
   .section-title.group{margin-top:48px;}
-  .section-title.group h2{font-size:21px;color:var(--gold);text-transform:none;letter-spacing:0;font-family:'Fraunces',serif;font-weight:600;}
+  .section-title.group h2{font-size:21px;color:var(--gold);text-transform:none;letter-spacing:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:600;}
   .section-title.group .line{background:var(--gold);opacity:.35;}
   .section-title.first{margin-top:0;}
   .kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;}
@@ -442,7 +440,7 @@
   .kpi{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px 16px 14px;position:relative;overflow:hidden;}
   .kpi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--gold);}
   .kpi .lbl{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;font-weight:600;margin-bottom:8px;}
-  .kpi .val{font-family:'Fraunces',serif;font-size:23px;font-weight:600;color:var(--navy);line-height:1.1;}
+  .kpi .val{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:23px;font-weight:600;color:var(--navy);line-height:1.1;}
   .kpi .sub{font-size:11.5px;color:var(--muted);margin-top:6px;padding-bottom:12px;}
   .kpi .sub b{color:var(--ink);}
   .kpi[data-drill]{cursor:pointer;transition:box-shadow .15s,border-color .15s;}
@@ -451,12 +449,12 @@
   .modal-overlay{position:fixed;inset:0;background:rgba(15,20,35,.5);z-index:100;display:none;align-items:center;justify-content:center;padding:24px;}
   .modal-box{background:var(--card);border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.25);width:100%;max-width:1100px;max-height:85vh;display:flex;flex-direction:column;overflow:hidden;}
   .modal-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:18px 22px;border-bottom:1px solid var(--border);}
-  .modal-header h3{margin:0 0 4px;font-family:'Fraunces',serif;font-size:19px;color:var(--navy);}
+  .modal-header h3{margin:0 0 4px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:19px;color:var(--navy);}
   .modal-sub{font-size:12.5px;color:var(--muted);}
   .modal-close{appearance:none;border:none;background:transparent;font-size:22px;line-height:1;color:var(--muted);cursor:pointer;padding:2px 6px;border-radius:6px;flex-shrink:0;}
   .modal-close:hover{background:var(--navy-pale);color:var(--navy);}
   .modal-search{padding:10px 22px;border-bottom:1px solid var(--border);}
-  .modal-search input{width:100%;padding:8px 11px;border:1px solid var(--border);border-radius:7px;font-size:13px;font-family:'Inter',sans-serif;}
+  .modal-search input{width:100%;padding:8px 11px;border:1px solid var(--border);border-radius:7px;font-size:13px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;}
   .modal-body{overflow:auto;padding:0 22px;flex:1;}
   .modal-table{width:100%;border-collapse:collapse;font-size:12.5px;}
   .modal-table thead th{position:sticky;top:0;background:var(--card);text-align:right;padding:9px 8px;border-bottom:2px solid var(--border);color:var(--navy);font-weight:700;white-space:nowrap;cursor:pointer;}
@@ -471,7 +469,7 @@
   .chart-grid.one{grid-template-columns:1fr;}
   @media (max-width:900px){.chart-grid,.chart-grid.even{grid-template-columns:1fr;}}
   .chart-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;}
-  .chart-card h3{font-size:13.5px;margin:0 0 14px;color:var(--navy);font-weight:600;font-family:'Inter',sans-serif;}
+  .chart-card h3{font-size:13.5px;margin:0 0 14px;color:var(--navy);font-weight:600;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;}
   .chart-card .wrap{position:relative;height:300px;}
   .chart-card .wrap.tall{height:360px;}
   .chart-card .wrap.xtall{height:480px;}
@@ -534,7 +532,7 @@
     border-radius:20px;padding:14px 18px;box-shadow:var(--shadow);gap:16px;}
   .logo-badge{width:52px;height:52px;border-radius:15px;box-shadow:0 6px 18px rgba(222,119,33,.28);}
   .eyebrow{color:var(--accent);margin:0 0 2px;font-size:10.5px;}
-  header.top h1{color:var(--ink);font-family:'Inter',sans-serif;font-weight:800;font-size:24px;letter-spacing:-.02em;margin:0;}
+  header.top h1{color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:800;font-size:24px;letter-spacing:-.02em;margin:0;}
   .header-text .tagline{margin:3px 0 0;font-size:12.5px;color:var(--muted);}
   .top-actions{margin-left:auto;display:flex;align-items:center;gap:10px;}
   .theme-toggle{appearance:none;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 6px;border-radius:999px;
@@ -593,7 +591,7 @@
   .hero-chip{flex-shrink:0;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;color:var(--ic);
     background:var(--chip);box-shadow:inset 0 0 0 1px var(--tint);}
   .hero-chip svg{width:20px;height:20px;}
-  .hero-half .big{font-family:'Inter',sans-serif;font-weight:800;font-size:32px;letter-spacing:-.02em;color:var(--ink);margin-bottom:8px;}
+  .hero-half .big{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:800;font-size:32px;letter-spacing:-.02em;color:var(--ink);margin-bottom:8px;}
   .hero-half .sub2{opacity:1;color:var(--muted);font-size:12.5px;min-height:34px;}
   .hero-bar{height:7px;border-radius:999px;background:var(--card-2);margin-top:12px;overflow:hidden;}
   html[data-theme="dark"] .hero-bar{background:#26272E;}
@@ -620,15 +618,15 @@
   .tab-btn.active{color:#fff;background:linear-gradient(135deg,#F59A45,#DE7721);box-shadow:0 6px 16px rgba(222,119,33,.30);}
 
   /* ---------- section titles ---------- */
-  .section-title h2{color:var(--ink);font-family:'Inter',sans-serif;font-weight:800;font-size:13px;letter-spacing:.09em;}
-  .section-title.group h2{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-.01em;
+  .section-title h2{color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:800;font-size:13px;letter-spacing:.09em;}
+  .section-title.group h2{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:800;letter-spacing:-.01em;
     background:linear-gradient(90deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent;}
   .section-title.group .line{background:linear-gradient(90deg,var(--accent),transparent);opacity:.35;}
 
   /* ---------- KPI tiles ---------- */
   .kpi{border-radius:16px;padding:16px 16px 14px;}
   .kpi::before{width:100%;height:3px;bottom:auto;background:linear-gradient(90deg,var(--accent),var(--accent-2));opacity:.85;}
-  .kpi .val{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-.02em;color:var(--ink);font-size:22px;}
+  .kpi .val{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:800;letter-spacing:-.02em;color:var(--ink);font-size:22px;}
   .kpi .sub b{color:var(--ink);}
   .kpi[data-drill]:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--accent);}
   .kpi[data-drill]:hover::after{color:var(--accent);}
@@ -648,7 +646,7 @@
   .modal-overlay[style*="flex"] .modal-box{animation:pop .28s var(--ease) both;}
   @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.97);}to{opacity:1;transform:none;}}
   .modal-box{border-radius:20px;}
-  .modal-header h3{color:var(--ink);font-family:'Inter',sans-serif;font-weight:800;}
+  .modal-header h3{color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:800;}
   .modal-search input{background:var(--card-2);color:var(--ink);border-color:var(--border);border-radius:11px;}
   .modal-table thead th{background:var(--card);color:var(--ink);}
   .modal-table tbody td{border-color:var(--border);}
@@ -1038,7 +1036,7 @@
     --warn:#E0712F; --warn-bg:rgba(224,113,47,.16);
     --ok:#4FA595; --ok-bg:rgba(79,165,149,.16);
   }
-  body{font-family:'Inter',sans-serif;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;}
   /* the old dark static sidebar/topbar rules no longer match anything (the new shell
      markup uses the reference's own class names — .side/.topbar/.page-head/etc.) or are
      superseded by the reference rules pasted above, which come later in the cascade. */
@@ -1067,7 +1065,7 @@
   }
   .stat:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);border-color:var(--accent);}
   .stat .label{color:var(--muted);}
-  .stat .value{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-.02em;color:var(--ink);}
+  .stat .value{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:800;letter-spacing:-.02em;color:var(--ink);}
   .stat .sub{color:var(--muted);}
   .chart-grid{grid-template-columns:1fr 1fr;margin-bottom:16px;}
   .chart-card{padding:18px 20px;}
@@ -1076,13 +1074,13 @@
 
   /* ---------- section headers (dash-h1/dash-h2) — same treatment as the reference's
      section-title.group / section-title, ported onto Land Leads' own existing classes ---------- */
-  .dash-h1{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-.01em;font-size:21px;
+  .dash-h1{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:800;letter-spacing:-.01em;font-size:21px;
     background:linear-gradient(90deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent;}
   .dash-h1::after{background:linear-gradient(90deg,var(--accent),transparent);opacity:.35;}
-  .dash-h2{font-family:'Inter',sans-serif;font-weight:800;font-size:12px;letter-spacing:.09em;color:var(--ink);}
+  .dash-h2{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:800;font-size:12px;letter-spacing:.09em;color:var(--ink);}
   .dash-h2::after{background:var(--border);}
   h2.section-title{color:var(--ink);}
-  .page-header h1{color:var(--ink);font-family:'Inter',sans-serif;font-weight:800;}
+  .page-header h1{color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:800;}
 
   /* ---------- tables ---------- */
   table th{background:var(--card-2);color:var(--muted);border-color:var(--border);}
@@ -1115,6 +1113,7 @@
   .csel-panel{background:var(--solid);border-color:var(--edge);border-radius:14px;box-shadow:var(--shadow-hover);}
   .csel-option.csel-selected{background:var(--navy-pale);}
   .csel-option:hover{background:var(--card-2);}
+  .csel-option.csel-hl{background:var(--navy-pale);outline:2px solid var(--accent);outline-offset:-2px;}
   .csel-search{border-color:var(--border);background:var(--card-2);color:var(--ink);border-radius:8px;}
 
   /* ---------- modals ----------
@@ -1155,7 +1154,7 @@
     -webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);}
   .auth-card{background:var(--card);border-color:var(--border);border-radius:20px;box-shadow:var(--shadow);}
   .auth-side .auth-card{background:transparent;box-shadow:none;}
-  .auth-card h1{color:var(--ink);font-family:'Inter',sans-serif;font-weight:800;}
+  .auth-card h1{color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-weight:800;}
   .auth-tag{color:var(--ink);}
   .auth-tag b{color:var(--accent);}
   .auth-card .btn-primary{background:var(--acc-grad);box-shadow:0 8px 20px rgba(222,119,33,.28);}
@@ -1178,6 +1177,52 @@
   .logo-badge{background:var(--solid);}
   .form-grid > div:not(.full) > label{color:var(--muted);}
   .two-col .form-grid > div:not(.full) > label, .erp-split .form-grid:not(.one-col) > div:not(.full) > label{color:var(--muted);}
+
+  /* =====================================================================================
+     FLAT / IN4-STYLE SIMPLIFICATION — the client asked for a plain, dense, corporate look
+     closer to IN4Suite instead of the glossy "glass" theme, while keeping every structural
+     feature of the newer shell (collapsible sidebar, dock mode, search, settings popover,
+     theme toggle). This layer only replaces the decorative surface — flat opaque panels,
+     thin solid borders, minimal shadow, solid brand colors instead of gradients/blur/glow,
+     no watermark or drifting background — everything else (markup, nav wiring, business
+     logic) is untouched. ===================================================================================== */
+  :root{
+    --bg:#F1F3F6; --card:#FFFFFF; --card-2:#F7F8FA; --border:#D9DEE5;
+    --ink:#1F2430; --muted:#6B7280; --navy-pale:#EEF1F6;
+    --solid:#FFFFFF; --solid-2:#F3F4F7; --edge:#D9DEE5;
+    --shadow:0 1px 2px rgba(15,20,30,.08); --shadow-hover:0 2px 8px rgba(15,20,30,.12);
+    --glass:#FFFFFF; --blur:none;
+    --ch-card:#FFFFFF; --ch-grid:#E4E7EC; --ch-label:#1F2430; --ch-tick:#6B7280; --ch-muted:#D9DEE5;
+    --acc-grad:var(--accent); --acc-glow:transparent;
+  }
+  html[data-theme="dark"]{
+    --bg:#1C1F24; --card:#23262C; --card-2:#2A2E35; --border:#363B43;
+    --ink:#E7E9EC; --muted:#9AA1AC; --navy-pale:#2A2E35;
+    --solid:#23262C; --solid-2:#2A2E35; --edge:#363B43;
+    --shadow:0 1px 2px rgba(0,0,0,.4); --shadow-hover:0 2px 8px rgba(0,0,0,.5);
+    --glass:#23262C;
+    --ch-card:#23262C; --ch-grid:#363B43; --ch-label:#E7E9EC; --ch-tick:#9AA1AC; --ch-muted:#363B43;
+  }
+  /* no ambient blurred backdrop or watermark in a plain corporate UI */
+  .glass-bg, .watermark{ display:none; }
+  body{ background:var(--bg); }
+
+  /* flatten the rounded "glass" corners to plain, lightly-rounded corporate edges */
+  .card,.stat,.chart-card,.kpi-row .card,.modal,.toolbar,.filter-panel .card,
+  .side,.dock,.dock-menu,.ws-menu,.settings-pop,.tb-results,.save-list,.csel-panel,
+  .multiselect-panel,.org-node,.stage-pill,.modal-box,.auth-card{ border-radius:6px; }
+  .icon-btn,.ws-logo,.logo-badge{ border-radius:4px; }
+  .btn,.btn-primary,.btn-ghost,.btn-gold,.btn-teal,.tb-btn,.idx-btn{ border-radius:4px; }
+  .seg{ border-radius:8px; } .seg button{ border-radius:6px; }
+
+  /* solid brand color instead of gradient text/bars/headers */
+  .dash-h1{ background:none; -webkit-background-clip:border-box; background-clip:border-box; color:var(--accent); }
+  .dash-h1::after{ background:var(--border); opacity:1; }
+  .modal-head{ background:var(--accent); }
+  .funnel-row .fbar{ background:var(--accent); }
+
+  /* plain solid highlight on the active nav item / selected pill, no colored glow */
+  .sn-item.on,.sn-item.active,.dk-item.on,.dm-item.on,.idx-btn.active,.stage-pill.now{ box-shadow:none; }
 
 </style>
 </head>
@@ -1955,8 +2000,7 @@ const DEFAULT_FIELD_CONFIG = [
   { field:'leadSource',         label:'Lead Source',            visible:true, mandatory:true,  filter:true  },
   { field:'channelPartnerCode', label:'Channel Partner',        visible:true, mandatory:false, filter:true  },
   { field:'assignedExecutive',  label:'Assigned Executive',     visible:true, mandatory:false, filter:true  },
-  { field:'village',            label:'Village Name',           visible:true, mandatory:false, filter:false },
-  { field:'surveyNumber',       label:'Survey Number(s)',       visible:true, mandatory:false, filter:false },
+  { field:'landmark',           label:'Landmark',                visible:true, mandatory:false, filter:false },
   { field:'googlePin',          label:'Location Pin & Map',     visible:true, mandatory:false, filter:false },
   { field:'landClassification', label:'Land Classification Type', visible:true, mandatory:false, filter:true },
   { field:'extent',             label:'Total Land Extent',      visible:true, mandatory:true,  filter:false },
@@ -2000,7 +2044,7 @@ function effectiveFieldConfig(){
 // Maps each configurable field to the New Lead form input(s) it controls.
 const FIELD_TO_INPUT = {
   leadSourceDateTime:['nl-datetime'], leadSource:['nl-source'], channelPartnerCode:['nl-cp'],
-  assignedExecutive:['nl-exec'], village:['nl-village'], surveyNumber:['nl-survey'],
+  assignedExecutive:['nl-exec'], landmark:['nl-landmark'],
   siteLocation:['nl-loc'], googlePin:['nl-pin'], landClassification:['nl-class'],
   extent:['nl-extent-val'],
   landownerName:['nl-owner'],
@@ -3514,6 +3558,16 @@ let suppressHistoryPush = false;
   }
   window.refreshSelectDisplay = refreshDisplay;
 
+  // All the elements a Tab/Shift+Tab press could reasonably land on — used so
+  // leaving the search box with Tab moves on to the *next real field* instead
+  // of falling out to whatever happens to be last in the DOM (the panel is
+  // appended to <body>, not where the field visually sits).
+  function focusableEls(){
+    return Array.from(document.querySelectorAll(
+      'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])'
+    )).filter(el => el.offsetParent !== null);
+  }
+
   function openPanelFor(select, display){
     const panel = document.createElement('div');
     panel.className = 'csel-panel';
@@ -3525,37 +3579,91 @@ let suppressHistoryPush = false;
     // landed — looking like letters appearing "one by one" instead of
     // building up a search phrase). Only renderList() below, which touches
     // just the <div class="csel-list">, runs per keystroke now.
-    panel.innerHTML = '<input type="text" class="csel-search" placeholder="Search…" autocomplete="off"><div class="csel-list" role="listbox"></div>';
+    panel.innerHTML = '<input type="text" class="csel-search" placeholder="Search…" autocomplete="off" role="combobox" aria-expanded="true"><div class="csel-list" role="listbox"></div>';
     document.body.appendChild(panel);
     display.classList.add('csel-open');
     const search = panel.querySelector('.csel-search');
     const list = panel.querySelector('.csel-list');
+    let rows = []; // currently-visible <option>s, in display order — kept in
+                    // sync with the DOM so arrow keys can move through them
+    let hlIdx = -1; // keyboard-highlighted row, independent of the selected value
+
+    function commit(v){
+      if(select.value !== v){
+        select.value = v;
+        select.dispatchEvent(new Event('change', { bubbles:true }));
+        select.dispatchEvent(new Event('input', { bubbles:true }));
+      }
+      refreshDisplay(select);
+      closeOpenPanel();
+      display.focus();
+    }
+
+    function setHighlight(idx){
+      const prev = list.querySelector('.csel-option.csel-hl');
+      if(prev) prev.classList.remove('csel-hl');
+      hlIdx = idx;
+      if(hlIdx < 0 || hlIdx >= rows.length) return;
+      const el = list.children[hlIdx];
+      if(!el) return;
+      el.classList.add('csel-hl');
+      el.scrollIntoView({ block:'nearest' });
+      search.setAttribute('aria-activedescendant', el.id || '');
+    }
 
     function renderList(filterText){
       const q = (filterText||'').trim().toLowerCase();
       const opts = Array.from(select.options);
-      const rows = opts.filter(o => !q || o.textContent.toLowerCase().includes(q));
-      list.innerHTML = rows.length ? rows.map(o => {
+      rows = opts.filter(o => !q || o.textContent.toLowerCase().includes(q));
+      list.innerHTML = rows.length ? rows.map((o, i) => {
         const isSel = o.value === select.value;
-        return '<div class="csel-option' + (isSel?' csel-selected':'') + (o.disabled?' csel-opt-disabled':'') + '" data-value="' + String(o.value).replace(/"/g,'&quot;') + '" role="option">' +
+        return '<div class="csel-option' + (isSel?' csel-selected':'') + (o.disabled?' csel-opt-disabled':'') + '" id="csel-opt-' + i + '" data-value="' + String(o.value).replace(/"/g,'&quot;') + '" role="option">' +
           '<span class="csel-check">' + (isSel ? '&#10003;' : '') + '</span><span class="csel-opt-text">' + (o.textContent || ' ') + '</span></div>';
       }).join('') : '<div class="csel-empty">No matches</div>';
       list.querySelectorAll('.csel-option:not(.csel-opt-disabled)').forEach(row => {
-        row.addEventListener('click', () => {
-          const v = row.dataset.value;
-          if(select.value !== v){
-            select.value = v;
-            select.dispatchEvent(new Event('change', { bubbles:true }));
-            select.dispatchEvent(new Event('input', { bubbles:true }));
-          }
-          refreshDisplay(select);
-          closeOpenPanel();
-          display.focus();
-        });
+        row.addEventListener('mouseenter', () => setHighlight(rows.findIndex(o => String(o.value) === row.dataset.value)));
+        row.addEventListener('click', () => commit(row.dataset.value));
       });
+      // keep the keyboard highlight on the selected value (or the first
+      // selectable row) every time the filtered list changes
+      const selIdx = rows.findIndex(o => o.value === select.value && !o.disabled);
+      const firstEnabled = rows.findIndex(o => !o.disabled);
+      setHighlight(selIdx >= 0 ? selIdx : firstEnabled);
     }
     search.addEventListener('input', () => renderList(search.value));
-    search.addEventListener('keydown', (e) => { e.stopPropagation(); if(e.key==='Escape'){ closeOpenPanel(); display.focus(); } });
+    search.addEventListener('keydown', (e) => {
+      e.stopPropagation();
+      if(e.key === 'Escape'){ closeOpenPanel(); display.focus(); return; }
+      if(e.key === 'ArrowDown' || e.key === 'ArrowUp'){
+        e.preventDefault();
+        if(!rows.length) return;
+        const dir = e.key === 'ArrowDown' ? 1 : -1;
+        let next = hlIdx;
+        for(let step = 0; step < rows.length; step++){
+          next = (next + dir + rows.length) % rows.length;
+          if(!rows[next].disabled) break;
+        }
+        setHighlight(next);
+        return;
+      }
+      if(e.key === 'Enter'){
+        e.preventDefault();
+        if(hlIdx >= 0 && hlIdx < rows.length && !rows[hlIdx].disabled) commit(rows[hlIdx].value);
+        return;
+      }
+      if(e.key === 'Tab'){
+        // Leaving the field: close the panel (keeping whatever was already
+        // selected) and hand focus to the next/previous real field, since
+        // the panel itself sits outside the form's normal tab order.
+        e.preventDefault();
+        const all = focusableEls();
+        const at = all.indexOf(display);
+        closeOpenPanel();
+        if(at === -1) { display.focus(); return; }
+        const target = all[at + (e.shiftKey ? -1 : 1)];
+        if(target) target.focus(); else display.focus();
+      }
+    });
     renderList('');
 
     const r = display.getBoundingClientRect();
@@ -3600,6 +3708,16 @@ let suppressHistoryPush = false;
       if(openState && openState.select === select){ closeOpenPanel(); return; }
       closeOpenPanel();
       openPanelFor(select, display);
+    });
+    // Enter/Space already open it (native button behavior fires 'click'); Up/Down
+    // while focused on the closed field opens it straight into the list, matching
+    // how a native <select> responds to the keyboard.
+    display.addEventListener('keydown', (e) => {
+      if((e.key === 'ArrowDown' || e.key === 'ArrowUp') && !select.disabled){
+        e.preventDefault();
+        closeOpenPanel();
+        openPanelFor(select, display);
+      }
     });
 
     refreshDisplay(select);
@@ -6122,8 +6240,7 @@ function renderNewLeadView(){
         </div>
         <div data-field="contactPersonName"><label>Contact Person Name</label><input type="text" id="nl-contactperson" placeholder="Name of the person to contact"></div>
         <div data-field="assignedExecutive"><label>Assigned Executive</label><select id="nl-exec"><option value="">— unassigned —</option>${assignableUsers().map(e=>`<option value="${e.name}" ${currentUser && e.uid===currentUser.uid ? 'selected' : ''}>${assigneeLabel(e)}</option>`).join('')}</select></div>
-        <div data-field="village"><label>Village Name</label><select id="nl-village"><option value="">Select village</option>${villages.map(v=>`<option value="${v.name}">${v.name}</option>`).join('')}</select></div>
-        <div data-field="surveyNumber"><label>Survey Number(s)</label><input type="text" id="nl-survey"></div>
+        <div data-field="landmark"><label>Landmark</label><input type="text" id="nl-landmark" placeholder="e.g. Near Apollo Hospital"></div>
         <div data-field="landClassification"><label>Land Classification Type</label><select id="nl-class"><option value="">— select —</option>${classes.map(c=>`<option value="${c.label}">${c.label}</option>`).join('')}</select></div>
         ${classFieldsHtml('nl', {})}
         <div data-field="extent">
@@ -6199,7 +6316,6 @@ function wireNewLeadViewEvents(){
     // quickly, unlike Site Location which is free text).
     const bpNew = badPhone([['Contact Number', document.getElementById('nl-contact').value]]);
     if(bpNew){ phoneAlert(bpNew); return; }
-    const village = document.getElementById('nl-village').value.trim();
     const exec = document.getElementById('nl-exec').value.trim() || 'Unassigned';
     const numOrNull = id => { const v = parseFloat(document.getElementById(id).value); return isNaN(v) ? null : v; };
     const lead = Object.assign({
@@ -6209,8 +6325,7 @@ function wireNewLeadViewEvents(){
       leadSource: document.getElementById('nl-source').value,
       channelPartnerCode: document.getElementById('nl-cp').value.trim(),
       contactPersonName: document.getElementById('nl-contactperson').value.trim(),
-      village, siteLocation: document.getElementById('nl-loc').value.trim(),
-      surveyNumber: document.getElementById('nl-survey').value.trim(),
+      landmark: document.getElementById('nl-landmark').value.trim(), siteLocation: document.getElementById('nl-loc').value.trim(),
       googlePin: document.getElementById('nl-pin').value.trim(),
       geo: readPickerGeo('nl') || null,
       landClassification: document.getElementById('nl-class').value,
@@ -6323,7 +6438,7 @@ function renderLeadDetailPage(){
 // (red * on the label, and enforced on Save).
 const MODIFY_FIELD_INPUTS = {
   landIdentificationName:'ov-e-landname', siteLocation:'ov-e-loc', contactNumber:'ov-e-contact', leadSourceDateTime:'ov-e-datetime', leadSource:'ov-e-source',
-  channelPartnerCode:'ov-e-cp', village:'ov-e-village', surveyNumber:'ov-e-survey',
+  channelPartnerCode:'ov-e-cp', landmark:'ov-e-landmark',
   googlePin:'ov-e-pin', landClassification:'ov-e-class', extent:'ov-e-extent-val',
   roadWidth:'ov-e-road', frontage:'ov-e-frontage', landownerName:'ov-e-owner',
   mediatorName:'ov-e-med', contactPersonName:'ov-e-contactperson', firstCallDate:'ov-e-firstcall', siteVisitDate:'ov-e-sitevisit', nextCallDate:'ov-e-nextcall',
@@ -6386,7 +6501,7 @@ function renderLocationFields(l){
   return `
     <div class="form-grid one-col">
       <div><label>Site Location</label><div>${l.siteLocation||'—'}</div></div>
-      <div><label>Village</label><div>${l.village||'—'}</div></div>
+      <div><label>Landmark</label><div>${l.landmark||l.village||'—'}</div></div>
       <div><label>Location Pin</label><div style="word-break:break-all;">${l.googlePin ? (/^https?:/.test(l.googlePin) ? `<a href="${l.googlePin}" target="_blank" rel="noopener">${l.googlePin}</a>` : l.googlePin) : '—'}</div></div>
       <div><label>Latitude</label><div>${g ? g.lat.toFixed(6) : '—'}</div></div>
       <div><label>Longitude</label><div>${g ? g.lng.toFixed(6) : '—'}</div></div>
@@ -6570,10 +6685,13 @@ function renderOverviewTab(l){
           ? `<select id="ov-e-exec"><option value="${l.assignedExecutive||''}" selected>${l.assignedExecutive||'— unassigned —'} (current)</option>${targets.map(u=>`<option value="${u.name}">${assigneeLabel(u)}</option>`).join('')}</select>`
           : `<input type="text" value="${l.assignedExecutive||'—'}" disabled title="You can't reassign this lead.">`}</div>
         <div><label>Reassign Remarks</label><input type="text" id="ov-e-exec-remarks" placeholder="Only used if the executive changes"></div>
-        <div><label>Village Name</label><select id="ov-e-village"><option value="">Select village</option>${villages.map(v=>`<option value="${v.name}" ${v.name===l.village?'selected':''}>${v.name}</option>`).join('')}</select></div>
-        <div><label>Survey Number</label><input type="text" id="ov-e-survey" value="${l.surveyNumber||''}"></div>
+        <div><label>Landmark</label><input type="text" id="ov-e-landmark" value="${(l.landmark||'').replace(/"/g,'&quot;')}" placeholder="e.g. Near Apollo Hospital"></div>
         <div><label>Land Classification Type</label><select id="ov-e-class"><option value="">— select —</option>${legacyClass}${classOpts}</select></div>
         ${classFieldsHtml('ov-e', l)}
+        <div class="full"><label>Negotiated Price (optional)</label>
+          <div class="field-pair"><input type="number" id="ov-e-negprice" step="0.01" value="${l.negotiatedPrice!=null?l.negotiatedPrice:''}" placeholder="Proposed price"><select id="ov-e-negprice-unit">${unitOpts(l.negotiatedPriceUnit||l.extentUnit)}</select></div>
+          <p style="font-size:11.5px;color:var(--muted);margin:4px 0 0;">A working figure anyone working the lead can note down while negotiating — Head still enters and confirms the official Final Price when actually closing it as Acquired.</p>
+        </div>
         <div><label>Total Extent</label>
           <div class="field-pair"><input type="number" id="ov-e-extent-val" step="0.01" value="${l.extentValue!=null?l.extentValue:''}"><select id="ov-e-extent-unit">${unitOpts(l.extentUnit)}</select></div></div>
         <div><label>Road Width (ft)</label><input type="number" id="ov-e-road" step="0.1" value="${l.roadWidth!=null?l.roadWidth:''}"></div>
@@ -6602,10 +6720,10 @@ function renderOverviewTab(l){
       <div><label>Contact Person Name</label><div>${l.contactPersonName||'—'}</div></div>
       <div><label>Lead Owner (Created By)</label><div>${leadCreatorName(l)}</div></div>
       <div><label>Assigned Executive</label><div>${l.assignedExecutive||'—'}</div></div>
-      <div><label>Village</label><div>${l.village||'—'}</div></div>
-      <div><label>Survey Number</label><div>${l.surveyNumber||'—'}</div></div>
+      <div><label>Landmark</label><div>${l.landmark||l.village||'—'}</div></div>
       <div><label>Land Classification Type</label><div>${l.landClassification||'—'}</div></div>
       ${cls ? `<div><label>${cls.label}</label><div>${cls.value}</div></div>` : ''}
+      ${l.negotiatedPrice!=null ? `<div><label>Negotiated Price</label><div>${fmtNum(l.negotiatedPrice)} / ${EXTENT_UNITS[l.negotiatedPriceUnit]?.label||''}</div></div>` : ''}
       <div><label>Total Extent</label><div>${fmtNum(l.extentValue)} ${EXTENT_UNITS[l.extentUnit]?.label||''} <span style="color:var(--muted)">(≈ ${fmtNum(sqft)} sqft)</span></div></div>
       <div><label>Road Width</label><div>${l.roadWidth!=null && l.roadWidth!=='' ? fmtNum(l.roadWidth)+' ft' : '—'}</div></div>
       <div><label>Frontage</label><div>${l.frontage!=null && l.frontage!=='' ? fmtNum(l.frontage)+' ft' : '—'}</div></div>
@@ -6795,7 +6913,9 @@ function renderStageTab(l){
         </div>
         <div id="cs-closing" class="full" style="display:none;">
           <div class="form-grid">
-            <div><label>Final Price${REQ}</label><div class="field-pair"><input type="number" id="cs-final-price" step="0.01" value="${l.finalPrice||''}"><select id="cs-final-price-unit">${unitOpts(l.finalPriceUnit||l.extentUnit)}</select></div></div>
+            <div><label>Final Price${REQ}</label><div class="field-pair"><input type="number" id="cs-final-price" step="0.01" value="${l.finalPrice!=null?l.finalPrice:(l.negotiatedPrice!=null?l.negotiatedPrice:'')}"><select id="cs-final-price-unit">${unitOpts(l.finalPriceUnit||l.negotiatedPriceUnit||l.extentUnit)}</select></div>
+              ${(l.finalPrice==null && l.negotiatedPrice!=null) ? `<p style="font-size:11.5px;color:var(--muted);margin:4px 0 0;">Pre-filled from the Negotiated Price entered earlier — review and adjust before confirming.</p>` : ''}
+            </div>
             <div><label>Final Date</label><input type="date" id="cs-final-date" value="${todayStr()}"></div>
           </div>
         </div>
@@ -6963,11 +7083,10 @@ function wireDetailTabEvents(l){
         leadSourceDateTime: val('ov-e-datetime') || l.leadSourceDateTime || '',
         channelPartnerCode: (val('ov-e-cp')||'').trim(),
         contactPersonName: (val('ov-e-contactperson')||'').trim(),
-        village: (val('ov-e-village')||'').trim(),
+        landmark: (val('ov-e-landmark')||'').trim(),
         siteLocation: (val('ov-e-loc')||'').trim(),
         contactNumber: (val('ov-e-contact')||'').trim(),
         landIdentificationName: (val('ov-e-landname')||'').trim(),
-        surveyNumber: (val('ov-e-survey')||'').trim(),
         googlePin: (val('ov-e-pin')||'').trim(),
         geo: geo || null,
         landClassification: (val('ov-e-class')||'').trim(),
@@ -6978,6 +7097,8 @@ function wireDetailTabEvents(l){
         firstCallDate: val('ov-e-firstcall') || '',
         siteVisitDate: val('ov-e-sitevisit') || '',
         nextCallDate: val('ov-e-nextcall') || '',
+        negotiatedPrice: numOrNull('ov-e-negprice'),
+        negotiatedPriceUnit: val('ov-e-negprice-unit') || l.extentUnit,
       }, readClassFields('ov-e'), mediatorFromSelect('ov-e-med', l), landownerFromSelect('ov-e-owner', l));
       if(patch.landClassification && landClassKind(patch.landClassification)==='jv' && patch.jvLandownerPct!=null && (patch.jvLandownerPct<0 || patch.jvLandownerPct>100)){
         alert('JV Ratio must be between 0 and 100 for the landowner share.'); return;
